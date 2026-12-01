@@ -6,6 +6,7 @@ Advent of code puzzles for 2026.
 
 | # | Task | Part 1 | Part 2 |
 |---|------|--------|--------|
+| 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | + | + |
 
 ### Thanks
 
