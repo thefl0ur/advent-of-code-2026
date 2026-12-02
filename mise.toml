@@ -11,3 +11,15 @@ run = "python -m aoc"
 
 [tasks.fmt]
 run = ["ruff check --fix", "ruff format"]
+
+[tasks.test]
+description = "Run tests: mise test [day]"
+usage = 'arg "[day]" help="Day number; all tests if omitted"'
+run = '''
+if [ -n "${usage_day:-}" ]; then
+  pattern="test_day$(printf %02d "${usage_day#0}").py"
+else
+  pattern="test_*.py"
+fi
+python -m unittest discover tests -v -p "$pattern"
+'''
